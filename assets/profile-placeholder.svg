@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" role="img" aria-label="Replace this placeholder with your profile photo">
+  <rect width="500" height="600" fill="#dce6f8"/>
+  <circle cx="250" cy="210" r="105" fill="#9bb5e7"/>
+  <path d="M65 600c10-155 78-238 185-238s175 83 185 238" fill="#9bb5e7"/>
+  <text x="250" y="535" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#244cae">YOUR PHOTO HERE</text>
+</svg>
